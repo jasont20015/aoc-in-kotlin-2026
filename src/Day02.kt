@@ -18,7 +18,7 @@ fun main() {
     }
     
     val testInput = readInput("Day02_test")
-//    check(part2(testInput) == 103)
+    check(part2(testInput) == 103)
     
     
     val input = readInput("Day02")

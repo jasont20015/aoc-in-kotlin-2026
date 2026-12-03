@@ -30,16 +30,16 @@ tasks.register("generateNextDay") {
         val newDayNum = String.format("%02d", prevDayNum + 1)
         File("$projectDir/src", "Day$newDayNum.kt").writeText(
             """fun main() {
-    fun part1(input: List<String>): Int {
-        return input.size
+    fun part1(input: List<String>): Long {
+        return 1L
     }
     
-    fun part2(input: List<String>): Int {
-        return input.size
+    fun part2(input: List<String>): Long {
+        return 1L
     }
     
     val testInput = readInput("Day${newDayNum}_test")
-    check(part1(testInput) == 1)
+    check(part1(testInput) == 1L)
     
     
     val input = readInput("Day${newDayNum}")
