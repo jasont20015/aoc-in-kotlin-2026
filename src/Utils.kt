@@ -19,3 +19,14 @@ fun String.md5() = BigInteger(1, MessageDigest.getInstance("MD5").digest(toByteA
  * The cleaner shorthand for printing output.
  */
 fun Any?.println() = println(this)
+
+
+fun isqrt(n: Long): Long {
+    var curr = n
+    var next = (curr + 1) / 2
+    while (next < curr) {
+        curr = next
+        next = (curr + n / curr) / 2
+    }
+    return curr
+}
